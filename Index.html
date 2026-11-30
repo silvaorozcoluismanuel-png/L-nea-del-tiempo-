@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nuestra línea del tiempo 💗</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:Georgia,'Times New Roman',serif;color:#573b59;
+background:linear-gradient(135deg,#ffe2ef,#e9ddff 55%,#dff3ff);padding:28px 16px 50px}
+header{text-align:center;max-width:760px;margin:0 auto 28px}
+h1{font-size:clamp(2rem,6vw,3.2rem);margin:10px 0;color:#a34e83}
+.subtitle{font-family:Arial,sans-serif;color:#806484;font-size:1rem}
+.heart{font-size:2rem;animation:pulse 1.5s infinite}
+@keyframes pulse{50%{transform:scale(1.2)}}
+.timeline{max-width:760px;margin:auto;position:relative}
+.timeline:before{content:"";position:absolute;left:50%;top:8px;bottom:8px;width:3px;background:#d99ac2;transform:translateX(-50%);border-radius:5px}
+.event{position:relative;width:50%;padding:0 34px 24px 0}
+.event:nth-child(even){margin-left:50%;padding:0 0 24px 34px}
+.year{display:block;margin-left:auto;border:0;border-radius:30px;padding:12px 25px;background:#fff7fc;color:#a34e83;font-size:1.2rem;font-weight:bold;box-shadow:0 5px 16px #9b6c9930;cursor:pointer;transition:.2s}
+.event:nth-child(even) .year{margin-left:0}
+.year:hover,.year.active{background:#b96b9c;color:white;transform:translateY(-2px)}
+.dot{position:absolute;right:-9px;top:15px;width:18px;height:18px;border-radius:50%;background:#fff;border:5px solid #c779a8;z-index:1}
+.event:nth-child(even) .dot{right:auto;left:-9px}
+.story{display:none;margin-top:12px;padding:18px 20px;background:#ffffffd9;border:1px solid #f3cce1;border-radius:18px;box-shadow:0 8px 24px #815d8520;line-height:1.65;font-family:Arial,sans-serif;animation:appear .35s ease}
+.story.show{display:block}
+.story p{margin:0}
+@keyframes appear{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+footer{text-align:center;margin:24px auto 0;color:#a34e83;font-size:1.5rem;font-style:italic}
+@media(max-width:560px){
+.timeline:before{left:13px}
+.event,.event:nth-child(even){width:100%;margin-left:0;padding:0 0 22px 42px}
+.event .year,.event:nth-child(even) .year{margin-left:0}
+.dot,.event:nth-child(even) .dot{left:4px;right:auto}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="heart">♡</div>
+<h1>Nuestra línea del tiempo</h1>
+<p class="subtitle">Una historia que comenzó mucho antes de que nos diéramos cuenta...</p>
+</header>
+<main class="timeline">
+  <section class="event"><span class="dot"></span><button class="year" aria-expanded="false">2008 ♡</button><div class="story"><p>Un 13 de diciembre de 2008 llegó al mundo Luis Manuel. Sin saberlo, comenzaba una historia que años después tendría un capítulo muy especial. Aquel niño todavía no imaginaba que, con el paso del tiempo, conocería a alguien que se volvería tan importante en su vida.</p></div></section>
+  <section class="event"><span class="dot"></span><button class="year" aria-expanded="false">2009 ♡</button><div class="story"><p>El 1 de febrero de 2009 nació Lourdes, nuestra Lulú. Una niña que crecería con sus propias aventuras, sueños y ocurrencias. Todavía faltaban varios años para que sus caminos se cruzaran, pero la vida ya estaba preparando una bonita coincidencia.</p></div></section>
+  <section class="event"><span class="dot"></span><button class="year" aria-expanded="false">2021 ♡</button><div class="story"><p>En 2021 Luis ya había visto a Lourdes y podía reconocerla de vista, pero estaban en aulas diferentes. Eran dos compañeros que coincidían en el mismo colegio sin imaginar todo lo que vendría después.</p></div></section>
+  <section class="event"><span class="dot"></span><button class="year" aria-expanded="false">2022 ♡</button><div class="story"><p>En 2022 llegó el momento de compartir la misma aula, la sección B. Ahora estaban más cerca y podían coincidir todos los días, aunque Luis todavía no sentía nada especial por ella. Por entonces, solo era una compañera más.</p></div></section>
+  <section class="event"><span class="dot"></span><button class="year" aria-expanded="false">2023 ♡</button><div class="story"><p>Algo empezó a cambiar. Luis comenzó a sentir una pequeña atracción por Lulú; quizá eran algunos detalles, su forma de ser o esos momentos que parecían simples, pero que poco a poco empezaban a significar algo más.</p></div></section>
+  <section class="event"><span class="dot"></span><button class="year" aria-expanded="false">2024 ♡</button><div class="story"><p>Para este año, Luis ya comenzaba a enamorarse de Lourdes. Lo que antes era una pequeña atracción se estaba convirtiendo en un sentimiento más grande. Y en diciembre llegó una fecha especial: tuvieron su primera salida, un recuerdo que quedó guardado en esta historia.</p></div></section>
+  <section class="event"><span class="dot"></span><button class="year" aria-expanded="false">2025 ♡</button><div class="story"><p>Luis decidió confesarle lo que sentía a Lulú. Le abrió su corazón y le hizo saber que estaba enamorado de ella. Sin embargo, las cosas no se dieron como esperaba y no comenzó una relación entre los dos. Aun así, aquel sentimiento ya formaba parte de su historia.</p></div></section>
+  <section class="event"><span class="dot"></span><button class="year" aria-expanded="false">2026 ♡</button><div class="story"><p>Después de tantas vueltas, conversaciones, momentos bonitos y dificultades, Luis y Lourdes encontraron la manera de estar juntos. Lo que parecía tan lejano finalmente comenzó a hacerse realidad. Y así, una historia que llevaba años escribiéndose empezó un nuevo capítulo.</p></div></section>
+  <section class="event"><span class="dot"></span><button class="year" aria-expanded="false">2027 ♡</button><div class="story"><p>Hay historias que no terminan en una fecha, porque todavía tienen muchos momentos por vivir, sueños por cumplir y recuerdos por crear. Lo que venga después... todavía está por escribirse. 💗</p></div></section>
+</main>
+<footer>¿Continuará...? ♡</footer>
+<script>
+document.querySelectorAll('.year').forEach(button=>{
+  button.addEventListener('click',()=>{
+    const story=button.nextElementSibling;
+    const opening=!story.classList.contains('show');
+    story.classList.toggle('show',opening);
+    button.classList.toggle('active',opening);
+    button.setAttribute('aria-expanded',String(opening));
+  });
+});
+</script>
+</body>
+</html>
